@@ -26,18 +26,6 @@ A Fullstack Engineer. Hanoi, Vietnam.
   <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
 </p>
 
-<h3>My most recent project</h3>
-<ul>
-  <li><b>ECP, airline distribution platform</b>: booking tools for Vietnam Airlines. (React, PrimeReact, Spring Boot). Fullstack Developer.</li>
-  <li><a href="https://tinz.vn"><i>TinZ, certification portal</i></a>: class registration and exam screens. Next.js, Shadcn, SEO. Frontend Developer.</li>
-  <li><a href="https://10sat.edu.vn"><i>10SAT, SAT practice platform</i></a>: question bank, mock exams, scoring. (Next.js, Spring Boot, SEO). Fullstack Developer.</li>
-  <li><a href="https://9study.vn"><i>9Study, admissions and exam prep</i></a>: school pages and practice exams. (Next.js, Spring Boot, SEO). Fullstack Developer.</li>
-  <li><a href="https://satizen.ai"><i>SATizen, Digital SAT practice</i></a>: adaptive study paths. (Next.js, Spring Boot, SEO). Fullstack Developer.</li>
-  <li><a href="https://lmspencil.com"><i>LMS Pencil, training centre platform</i></a>: class and exam management. (Next.js, Spring Boot, SEO). Fullstack Developer.</li>
-  <li><a href="https://chat.aipencil.ai"><i>Chat Pencil, AI chat product</i></a>: sales and support assistant. (Next.js, Spring Boot, SEO). Fullstack Developer.</li>
-  <li><a href="https://toeicpencil.com"><i>TOEIC Pencil, TOEIC practice</i></a>: part drills and full mock tests. (Next.js, Spring Boot, SEO). Fullstack Developer.</li>
-</ul>
-
 <h3>My GitHub contributions summary</h3>
 
 [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=duythaidev&theme=dark&ring=fb4362&file=fb4362&currStreakNum=fb4362&currStreakLabel=fb4362&hide_border=true)](https://git.io/streak-stats)
